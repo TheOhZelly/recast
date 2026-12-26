@@ -1,5 +1,24 @@
 # Changelog
 
+## [0.25.2](https://github.com/benjamn/recast/compare/v0.25.1...v0.25.2) (2026-12-26)
+
+
+### Features
+
+* **printer:** add a `blankLinesInObjects` option ([c15c28f](https://github.com/benjamn/recast/commit/c15c28fb95c03841c7d8c6eeae952a09c5580fb6))
+* **printer:** add an option to omit blank lines around multi-line properties ([7fc1508](https://github.com/benjamn/recast/commit/7fc150885573614c893e5730bbf4e8317ee42664))
+
+
+### Bug Fixes
+
+* **parser:** correct Babel's locations of unnamed Flow parameters ([#1574](https://github.com/benjamn/recast/issues/1574)) ([467775a](https://github.com/benjamn/recast/commit/467775af0bb6ff247e50dd4cd0d570035fc2ef85))
+* **printer:** print Flow function types, methods and parentheses correctly ([#1573](https://github.com/benjamn/recast/issues/1573)) ([5a5643e](https://github.com/benjamn/recast/commit/5a5643e060df682b52bffdfc5ea28695e619266c))
+
+
+### Performance Improvements
+
+* speed up printing and parsing ([#1577](https://github.com/benjamn/recast/issues/1577)) ([ef32e77](https://github.com/benjamn/recast/commit/ef32e77850cbdc7452032afa6edd2d293d58a979))
+
 ## [0.25.1](https://github.com/benjamn/recast/compare/v0.25.0...v0.25.1) (2026-12-26)
 
 
